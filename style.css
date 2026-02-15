@@ -1,0 +1,101 @@
+body {
+  background-color: rgb(233, 191, 191);
+  display: block;
+}
+hr {
+  color: yellowgreen;
+}
+img {
+  width: 500px;
+  height: 421.33px;
+  justify-content: center;
+  align-items: center;
+  padding-left: 350px;
+  padding-right: 350px;
+}
+
+.bottom-side {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin-top: 30px;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 320px; /* Constant width for all elements */
+}
+
+input {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #db9292;
+  background-color: #db9292;
+  color: white;
+  font-size: 15px;
+  outline: none;
+}
+
+input:focus {
+  border-color: rgb(159, 25, 45); /* Glow effect when clicking */
+}
+
+.login-btn,
+.forgot-btn {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 15px;
+  transition: all 0.3s ease;
+}
+
+.login-btn {
+  background-color: rgb(171, 100, 83);
+  color: black;
+}
+
+.forgot-btn {
+  background-color: transparent;
+  color: rgb(171, 100, 83);
+  border: 1px solid rgb(171, 100, 83);
+  margin-top: 10px;
+}
+
+.logo {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  width: 80px; /* Adjusted size slightly for visibility */
+  height: auto;
+  padding: 0; /* Reset the padding from the general img rule */
+}
+
+.footer {
+  margin-top: 50px;
+  padding: 40px 20px;
+  text-align: center;
+  border-top: 1px solid #eee;
+  font-size: 14px;
+  color: #666;
+}
+
+.footer-links {
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: rgb(171, 100, 83);
+  transition: opacity 0.3s;
+}
+
+.footer-links a:hover {
+  opacity: 0.7;
+}
